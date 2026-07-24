@@ -1,3 +1,7 @@
+readme alttadır jetsonda bridge.py yer kontrolde station.py çalışmaktadır mini rovun elektronik altyapısı hazır olmadığından dolayı denenmemiştir
+
+
+
 # 🌊 Teknofest ROV İletişim Sistemi
 
 **İleri Kategori Otonom Su Altı Yarışması - Ağ Mimarisi & İletişim Yazılımı**
