@@ -1,0 +1,46 @@
+{
+    "deadzone": 0.08,
+    "center_offsets": {
+        "left_x": 0.0,
+        "left_y": 0.0,
+        "right_x": 0.0,
+        "right_y": -0.0079,
+        "lt": -1.0,
+        "rt": -1.0
+    },
+    "buttons": {
+        "mode_manual": 0,
+        "mode_stabilize": 1,
+        "arm": 2,
+        "disarm": 3,
+        "camera_tilt_up": 4,
+        "camera_tilt_down": 5
+    },
+    "axes": {
+        "left_x": {
+            "id": 0,
+            "inv": true
+        },
+        "left_y": {
+            "id": 2,
+            "inv": false
+        },
+        "right_x": {
+            "id": 3,
+            "inv": false
+        },
+        "right_y": {
+            "id": 1,
+            "inv": true
+        },
+        "lt": {
+            "id": 5,
+            "inv": false
+        },
+        "rt": {
+            "id": 6,
+            "inv": false
+        }
+    },
+    "updated_at": "2026-07-23 03:46:39"
+}
